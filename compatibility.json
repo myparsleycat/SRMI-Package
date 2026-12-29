@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "component": "importer:SRMI",
+  "source": "myparsleycat",
+  "provides": [],
+  "requires": []
+}
